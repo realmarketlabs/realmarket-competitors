@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="150" viewBox="0 0 720 150">
+  <g transform="translate(20,28)">
+    <circle cx="46" cy="46" r="40" fill="none" stroke="#f2efe6" stroke-width="5"/>
+    <circle cx="46" cy="46" r="22" fill="none" stroke="#f2efe6" stroke-width="5" opacity=".55"/>
+    <circle cx="46" cy="46" r="7" fill="#ff7a45"/>
+    <circle cx="78" cy="22" r="6" fill="#f2efe6"/>
+    <circle cx="14" cy="64" r="5" fill="#f2efe6" opacity=".7"/>
+    <circle cx="70" cy="80" r="4" fill="#f2efe6" opacity=".5"/>
+  </g>
+  <text x="128" y="78" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="50" font-weight="700" fill="#f2efe6" letter-spacing="-1">competitors</text>
+  <text x="131" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#a9b5ad">by <tspan fill="#ff7a45" font-weight="700">RealMarket</tspan> · know your market before it knows you</text>
+</svg>

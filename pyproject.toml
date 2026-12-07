@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realmarket-competitors"
+version = "0.1.0"
+description = "Find your competitors, compare positioning and track what they change."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+realmarket-competitors = "realmarket_competitors.cli:main"
+
+[tool.setuptools]
+packages = ["realmarket_competitors"]
